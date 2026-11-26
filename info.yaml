@@ -19,7 +19,7 @@ project:
   source_files:
     - "hsync_generator.v"
     #- 1. Display image
-    - "Battleship.v"
+    - "BattleshipFinal.v"
     # 2. Text mode
     #- "19_top_SwitchTextDisplay_playground.v"
     #- "19_text_screen_gen_playground.v"
